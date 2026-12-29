@@ -27,6 +27,6 @@ The recall and the [player controller](Assets/00_Scripts/Enzo/Player/Movement/Pl
 
 ## Open the project
 
-Unity 2022.3.4f1, scene to play "Assets/01_Scenes/Menu".
+Unity 2022.3.4f1, scene to play `Assets/01_Scenes/Menu`.
 
 Third-party packages: Spine, DOTween, Total JSON, XInputDotNet and 2D Destruction.
