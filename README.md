@@ -2,6 +2,8 @@
 
 2D action game built around a gun that holds a single bullet: shoot it, then call it back.
 
+<p align="center"><img src="Assets/Graph/Video/Intro V2.mp4" width="392" alt="RavenSong: introduction animation"></p>
+
 Made in Unity by a student team at E-Artsup, 2023-2024. [Play it on itch.io](https://minakorii.itch.io/raven-song)
 
 ## Team
