@@ -18,12 +18,12 @@ Made in Unity by a student team at E-Artsup, 2023-2024. [Play it on itch.io](htt
 
 ## Weapon, camera, input and props (Enzo Dufour)
 
-- **Weapon:** the [shooting](Assets/Scripts/Enzo/Weapon/Fire/FireOneBullet.cs) and the [collisions](Assets/00_Scripts/Enzo/Weapon/Bullet/ForAllBullet/BulletCollisionDetection.cs) of the single bullet and the [recall](Assets/Scripts/Enzo/Player/RecallBall/RecallBullet.cs) that brings it back to the player.
-- **Camera:** a [camera target](Assets/Scripts/Enzo/Camera/CameraPointMovement.cs) that adapts to walking, stopping and aiming.
-- **Input and pause:** the [input reader](Assets/Scripts/Enzo/Input/InputReader.cs) and the [pause menu](Assets/Scripts/Enzo/Pause/PauseController.cs).
-- **Interactive props:** [levers](Assets/Scripts/Enzo/Props/ActivableObject/Lever.cs) that open [doors](Assets/Scripts/Enzo/Props/ActivableObject/Door.cs), [breakable walls](Assets/Scripts/Enzo/Props/BreakableObject/ExploseWall.cs) and [chandeliers](Assets/Scripts/Enzo/Props/Chandelier/Chandelier.cs) that fall when the bullet cuts their rope.
+- **Weapon:** the [shooting](Assets/00_Scripts/Enzo/Weapon/Fire/FireOneBullet.cs) and the [collisions](Assets/00_Scripts/Enzo/Weapon/Bullet/ForAllBullet/BulletCollisionDetection.cs) of the single bullet and the [recall](Assets/00_Scripts/Enzo/Player/RecallBall/RecallBullet.cs) that brings it back to the player.
+- **Camera:** a [camera target](Assets/00_Scripts/Enzo/Camera/CameraPointMovement.cs) that adapts to walking, stopping and aiming.
+- **Input and pause:** the [input reader](Assets/00_Scripts/Enzo/Input/InputReader.cs) and the [pause menu](Assets/00_Scripts/Enzo/Pause/PauseController.cs).
+- **Interactive props:** [levers](Assets/00_Scripts/Enzo/Props/ActivableObject/Lever.cs) that open [doors](Assets/00_Scripts/Enzo/Props/ActivableObject/Door.cs), [breakable walls](Assets/00_Scripts/Enzo/Props/BreakableObject/ExploseWall.cs) and [chandeliers](Assets/00_Scripts/Enzo/Props/Chandelier/Chandelier.cs) that fall when the bullet cuts their rope.
 
-The recall and the [player controller](Assets/Scripts/Enzo/Player/Movement/PlayerController2D.cs) were programmed with Aurelien Favereaux.
+The recall and the [player controller](Assets/00_Scripts/Enzo/Player/Movement/PlayerController2D.cs) were programmed with Aurelien Favereaux.
 
 ## Open the project
 
